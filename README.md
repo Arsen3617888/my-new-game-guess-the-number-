@@ -105,4 +105,5 @@ function resetGame() {
   lives = 5;
   updateLivesDisplay();
 }
-                                                                
+                               #LINK                                
+file:///C:/Users/Arsen/OneDrive/Desktop/game.html/game.html
